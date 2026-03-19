@@ -1,0 +1,21 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1ecf3;
+}
+
+h1{
+    margin: 0 auto;
+    width: 70%;
+    color: darkmagenta;
+}
+
+.welcomeText{
+    color: #4b0082;
+    font-size: 18px;
+}
+
+ul li{
+    font-size: 15px;
+    margin: 10px;
+    
+}

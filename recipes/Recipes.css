@@ -1,0 +1,28 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1ecf3;
+}
+
+h1{
+    margin: 0 auto;
+    width: 30%;
+    text-align: center;
+    color: darkmagenta;
+}
+
+.Disclaimer{
+    margin: 0 auto;
+    width: 31%;
+    text-align: center;
+    color: #4b0082;
+    font-size: 18px;
+}
+
+img{
+    margin-left: 30%;
+    margin-top: 20px;
+    width: 40%;
+    padding: 3px;
+    border:solid 3px #ad76c3;
+}
+
